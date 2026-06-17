@@ -1,0 +1,6 @@
+{
+  "name": "Precision Desktop Clock",
+  "description": "精美可調整大小的數位毫秒時鐘，支援 Windows 系統最上層浮動顯示（子母畫面模式）",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
